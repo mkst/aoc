@@ -1,6 +1,11 @@
 # aoc
 [Advent Of Code](http://adventofcode.com/) solutions in a mixture of languages, predominantly Q/kdb+.
 
+**2026**
+
+| Stars        | Day                                            | Solutions      |
+|:------------:|:-----------------------------------------------|:---------------|
+| :star::star: | Day 1: Dusty Shed                              | [q](2026/01.q) |
 
 **2025**
 
