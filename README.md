@@ -6,6 +6,7 @@
 | Stars        | Day                                            | Solutions      |
 |:------------:|:-----------------------------------------------|:---------------|
 | :star::star: | Day 1: Dusty Shed                              | [q](2026/01.q) |
+| :star::star: | Day 2: Fulminating Farmland                    | [q](2026/02.q) |
 
 **2025**
 
