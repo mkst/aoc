@@ -8,6 +8,8 @@
 | :star::star: | Day 1: Dusty Shed                              | [q](2026/01.q) |
 | :star::star: | Day 2: Fulminating Farmland                    | [q](2026/02.q) |
 | :star::star: | Day 3: Foggy Forest                            | [q](2026/03.q) |
+|              | Day 4: Perilous Pier                           |                |
+| :star::star: | Day 5: Rhythmic Factory                        | [q](2026/05.q) |
 
 **2025**
 
